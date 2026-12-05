@@ -1,0 +1,2116 @@
+{
+ "srm50": {
+  "test": 99,
+  "p_0.05": 24,
+  "p_0.01": 17,
+  "p_0.001": 12,
+  "tasarim_dengesiz_dahil": 4,
+  "dengesizler_haric_p001": 8
+ },
+ "srm_drift": {
+  "test": 93,
+  "p_0.05": 10,
+  "p_0.01": 6,
+  "p_0.001": 4,
+  "oran_001": 4.0
+ },
+ "srm_karsilastirma": {
+  "yalniz_50": 11,
+  "yalniz_drift": 3,
+  "ikisi": 1,
+  "hicbiri": 84
+ },
+ "srm_en_kotu": [
+  {
+   "deney": "6f8a33",
+   "varyant": 1,
+   "kontrol": 3057915,
+   "treatment": 3053850,
+   "pay": 0.4997,
+   "p50": 0.10011724353002792,
+   "drift_p": 0.0,
+   "tasarim_dengesiz": false
+  },
+  {
+   "deney": "a4386f",
+   "varyant": 1,
+   "kontrol": 4982696,
+   "treatment": 4983112,
+   "pay": 0.5,
+   "p50": 0.8951612897011496,
+   "drift_p": 0.0,
+   "tasarim_dengesiz": false
+  },
+  {
+   "deney": "81761c",
+   "varyant": 2,
+   "kontrol": 1876887,
+   "treatment": 14690234,
+   "pay": 0.8867,
+   "p50": 0.0,
+   "drift_p": 1.1333188350361563e-145,
+   "tasarim_dengesiz": true
+  },
+  {
+   "deney": "4db6c7",
+   "varyant": 2,
+   "kontrol": 726855,
+   "treatment": 727149,
+   "pay": 0.5001,
+   "p50": 0.8073723158705672,
+   "drift_p": 9.94025357494675e-106,
+   "tasarim_dengesiz": false
+  },
+  {
+   "deney": "26bd38",
+   "varyant": 1,
+   "kontrol": 3813696,
+   "treatment": 3798788,
+   "pay": 0.499,
+   "p50": 6.543903500863783e-08,
+   "drift_p": 0.0010988100773586028,
+   "tasarim_dengesiz": false
+  },
+  {
+   "deney": "cf1b96",
+   "varyant": 1,
+   "kontrol": 2696764,
+   "treatment": 2695777,
+   "pay": 0.4999,
+   "p50": 0.670814206279786,
+   "drift_p": 0.0033121190632133053,
+   "tasarim_dengesiz": false
+  },
+  {
+   "deney": "873d9d",
+   "varyant": 1,
+   "kontrol": 33420960,
+   "treatment": 33416336,
+   "pay": 0.5,
+   "p50": 0.5716666232372507,
+   "drift_p": 0.014595287607460714,
+   "tasarim_dengesiz": false
+  },
+  {
+   "deney": "47a23b",
+   "varyant": 1,
+   "kontrol": 3168538,
+   "treatment": 3164081,
+   "pay": 0.4996,
+   "p50": 0.07653873716414737,
+   "drift_p": 0.019240610675511936,
+   "tasarim_dengesiz": false
+  }
+ ],
+ "srm_tasarim_tuzagi": [
+  {
+   "deney": "54a85a",
+   "varyant": 0,
+   "pay": 0.0299,
+   "p50": 0.0,
+   "drift_p": 0.8939247410833752
+  },
+  {
+   "deney": "c3d89d",
+   "varyant": 2,
+   "pay": 0.4616,
+   "p50": 0.0,
+   "drift_p": 0.2066752316993484
+  },
+  {
+   "deney": "eeefa3",
+   "varyant": 3,
+   "pay": 0.6664,
+   "p50": 0.0,
+   "drift_p": 0.673917956727023
+  },
+  {
+   "deney": "81761c",
+   "varyant": 2,
+   "pay": 0.8867,
+   "p50": 0.0,
+   "drift_p": 1.1333188350361563e-145
+  }
+ ],
+ "telemetri": {
+  "yontem": "Her artım, aynı fazdaki (aynı saat diliminden gelen) artımların medyanıyla kıyaslandı; 5 katından büyük veya beşte birinden küçük olanlar işaretlendi. İlk iki ve son aralık dışarıda bırakıldı.",
+  "uyari": "Bunlar 'telemetri kaybı' olarak kanıtlanamaz. time_since_start yalnızca deneyin başından geçen günü verir; takvim tarihi anonimleştirme sırasında silinmiştir. Bu yüzden haftanın günü etkisi (hafta sonu düşüşü) ile veri kaybı birbirinden AYIRT EDİLEMEZ. İşaretlenen noktalar bir uyarı listesidir, bir teşhis değil.",
+  "anomali": 744,
+  "etkilenen_treatment": 44,
+  "treatment_toplam": 99,
+  "cokus": 555,
+  "sicrama": 186,
+  "en_buyuk": [
+   {
+    "deney": "eeefa3",
+    "varyant": 1,
+    "kol": "kontrol",
+    "gun": 4.5,
+    "kat": 5754.0
+   },
+   {
+    "deney": "eeefa3",
+    "varyant": 3,
+    "kol": "kontrol",
+    "gun": 4.5,
+    "kat": 5754.0
+   },
+   {
+    "deney": "eeefa3",
+    "varyant": 1,
+    "kol": "kontrol",
+    "gun": 3.5,
+    "kat": 5704.57
+   },
+   {
+    "deney": "eeefa3",
+    "varyant": 3,
+    "kol": "kontrol",
+    "gun": 3.5,
+    "kat": 5704.57
+   },
+   {
+    "deney": "eeefa3",
+    "varyant": 1,
+    "kol": "treatment",
+    "gun": 4.0,
+    "kat": 4612.62
+   },
+   {
+    "deney": "eeefa3",
+    "varyant": 3,
+    "kol": "treatment",
+    "gun": 4.0,
+    "kat": 4151.08
+   }
+  ]
+ },
+ "ornek_162a38": {
+  "deney": "162a38",
+  "sure": 42.0,
+  "nokta": 70,
+  "seri": [
+   {
+    "gun": 7.0,
+    "rel": -0.032
+   },
+   {
+    "gun": 7.5,
+    "rel": -0.137
+   },
+   {
+    "gun": 8.0,
+    "rel": -0.116
+   },
+   {
+    "gun": 8.5,
+    "rel": -0.116
+   },
+   {
+    "gun": 9.0,
+    "rel": -0.097
+   },
+   {
+    "gun": 9.5,
+    "rel": -0.085
+   },
+   {
+    "gun": 10.0,
+    "rel": -0.036
+   },
+   {
+    "gun": 10.5,
+    "rel": -0.01
+   },
+   {
+    "gun": 11.000000000000002,
+    "rel": -0.016
+   },
+   {
+    "gun": 11.500000000000002,
+    "rel": -0.109
+   },
+   {
+    "gun": 12.000000000000002,
+    "rel": -0.044
+   },
+   {
+    "gun": 12.5,
+    "rel": 0.002
+   },
+   {
+    "gun": 13.0,
+    "rel": 0.007
+   },
+   {
+    "gun": 13.5,
+    "rel": 0.018
+   },
+   {
+    "gun": 14.0,
+    "rel": 0.019
+   },
+   {
+    "gun": 14.5,
+    "rel": 0.031
+   },
+   {
+    "gun": 15.0,
+    "rel": 0.03
+   },
+   {
+    "gun": 15.5,
+    "rel": -0.025
+   },
+   {
+    "gun": 16.0,
+    "rel": -0.023
+   },
+   {
+    "gun": 16.5,
+    "rel": -0.011
+   },
+   {
+    "gun": 17.0,
+    "rel": 0.038
+   },
+   {
+    "gun": 17.5,
+    "rel": 0.061
+   },
+   {
+    "gun": 18.0,
+    "rel": 0.07
+   },
+   {
+    "gun": 18.5,
+    "rel": 0.027
+   },
+   {
+    "gun": 19.0,
+    "rel": 0.029
+   },
+   {
+    "gun": 19.5,
+    "rel": 0.04
+   },
+   {
+    "gun": 20.0,
+    "rel": 0.069
+   },
+   {
+    "gun": 20.5,
+    "rel": 0.06
+   },
+   {
+    "gun": 21.0,
+    "rel": 0.05
+   },
+   {
+    "gun": 21.5,
+    "rel": 0.047
+   },
+   {
+    "gun": 22.000000000000004,
+    "rel": 0.088
+   },
+   {
+    "gun": 22.500000000000004,
+    "rel": 0.083
+   },
+   {
+    "gun": 23.000000000000004,
+    "rel": 0.077
+   },
+   {
+    "gun": 23.500000000000004,
+    "rel": 0.07
+   },
+   {
+    "gun": 24.000000000000004,
+    "rel": 0.081
+   },
+   {
+    "gun": 24.5,
+    "rel": 0.069
+   },
+   {
+    "gun": 25.0,
+    "rel": 0.048
+   },
+   {
+    "gun": 25.5,
+    "rel": 0.068
+   },
+   {
+    "gun": 26.0,
+    "rel": 0.087
+   },
+   {
+    "gun": 26.5,
+    "rel": 0.08
+   },
+   {
+    "gun": 27.0,
+    "rel": 0.096
+   },
+   {
+    "gun": 27.5,
+    "rel": 0.049
+   },
+   {
+    "gun": 28.0,
+    "rel": 0.007
+   },
+   {
+    "gun": 28.5,
+    "rel": -0.005
+   },
+   {
+    "gun": 29.0,
+    "rel": 0.006
+   },
+   {
+    "gun": 29.5,
+    "rel": -0.06
+   },
+   {
+    "gun": 30.0,
+    "rel": -0.078
+   },
+   {
+    "gun": 30.5,
+    "rel": -0.047
+   },
+   {
+    "gun": 31.0,
+    "rel": -0.047
+   },
+   {
+    "gun": 31.5,
+    "rel": -0.019
+   },
+   {
+    "gun": 32.0,
+    "rel": -0.0
+   },
+   {
+    "gun": 32.5,
+    "rel": -0.019
+   },
+   {
+    "gun": 33.5,
+    "rel": -0.022
+   },
+   {
+    "gun": 34.0,
+    "rel": -0.031
+   },
+   {
+    "gun": 34.5,
+    "rel": -0.036
+   },
+   {
+    "gun": 35.0,
+    "rel": -0.047
+   },
+   {
+    "gun": 35.5,
+    "rel": -0.046
+   },
+   {
+    "gun": 36.0,
+    "rel": -0.054
+   },
+   {
+    "gun": 36.5,
+    "rel": -0.045
+   },
+   {
+    "gun": 37.0,
+    "rel": -0.056
+   },
+   {
+    "gun": 37.5,
+    "rel": -0.07
+   },
+   {
+    "gun": 38.0,
+    "rel": 0.566
+   },
+   {
+    "gun": 38.5,
+    "rel": -0.044
+   },
+   {
+    "gun": 39.0,
+    "rel": -0.037
+   },
+   {
+    "gun": 39.5,
+    "rel": -0.021
+   },
+   {
+    "gun": 40.0,
+    "rel": -0.016
+   },
+   {
+    "gun": 40.5,
+    "rel": -0.003
+   },
+   {
+    "gun": 41.0,
+    "rel": -0.008
+   },
+   {
+    "gun": 41.5,
+    "rel": -0.022
+   },
+   {
+    "gun": 42.0,
+    "rel": -0.016
+   }
+  ],
+  "en_uc_gun": 38.0,
+  "en_uc_rel": 0.57,
+  "son_rel": -0.016,
+  "not": "Datasheet bu deneyin 1 numaralı metriğinde, başlangıçtan 38 gün sonra alınan treatment ortalamasında bir sıçrama olduğunu ve bunun telemetri kaybından kaynaklanabileceğini söylüyor."
+ },
+ "kayma": {
+  "seri": 360,
+  "guclu_kayma": 84,
+  "guclu_oran": 23.3,
+  "azalan": 50,
+  "artan": 34,
+  "isaret_degistiren": 7,
+  "anlamli_seri": 103,
+  "guclu_kayma_anlamli": 32,
+  "en_buyuk": [
+   {
+    "deney": "591c2c",
+    "varyant": 1,
+    "metrik": 2,
+    "ilk_yari": -23.89,
+    "son_yari": 0.36,
+    "rho": 0.51
+   },
+   {
+    "deney": "591c2c",
+    "varyant": 1,
+    "metrik": 4,
+    "ilk_yari": -16.24,
+    "son_yari": 1.85,
+    "rho": 0.441
+   },
+   {
+    "deney": "591c2c",
+    "varyant": 1,
+    "metrik": 3,
+    "ilk_yari": -13.69,
+    "son_yari": 0.79,
+    "rho": 0.497
+   },
+   {
+    "deney": "591c2c",
+    "varyant": 1,
+    "metrik": 1,
+    "ilk_yari": -11.0,
+    "son_yari": 1.82,
+    "rho": 0.622
+   },
+   {
+    "deney": "3b4300",
+    "varyant": 1,
+    "metrik": 4,
+    "ilk_yari": 98.32,
+    "son_yari": 110.85,
+    "rho": 0.684
+   },
+   {
+    "deney": "3b4300",
+    "varyant": 2,
+    "metrik": 4,
+    "ilk_yari": 1.27,
+    "son_yari": -2.88,
+    "rho": -0.943
+   }
+  ]
+ },
+ "ornek_54a85a": {
+  "deney": "54a85a",
+  "varyant": [
+   0,
+   1,
+   2
+  ],
+  "seri": [
+   {
+    "varyant": 0,
+    "gun": 6.5,
+    "rel": -0.56
+   },
+   {
+    "varyant": 0,
+    "gun": 7.0,
+    "rel": -0.317
+   },
+   {
+    "varyant": 0,
+    "gun": 7.5,
+    "rel": -0.262
+   },
+   {
+    "varyant": 0,
+    "gun": 8.0,
+    "rel": 0.095
+   },
+   {
+    "varyant": 0,
+    "gun": 8.5,
+    "rel": 0.217
+   },
+   {
+    "varyant": 0,
+    "gun": 9.0,
+    "rel": -0.318
+   },
+   {
+    "varyant": 0,
+    "gun": 9.5,
+    "rel": -0.514
+   },
+   {
+    "varyant": 0,
+    "gun": 10.0,
+    "rel": -0.484
+   },
+   {
+    "varyant": 0,
+    "gun": 10.5,
+    "rel": -0.714
+   },
+   {
+    "varyant": 0,
+    "gun": 11.000000000000002,
+    "rel": -0.687
+   },
+   {
+    "varyant": 0,
+    "gun": 11.500000000000002,
+    "rel": -0.433
+   },
+   {
+    "varyant": 0,
+    "gun": 12.000000000000002,
+    "rel": -0.223
+   },
+   {
+    "varyant": 0,
+    "gun": 12.5,
+    "rel": 0.09
+   },
+   {
+    "varyant": 0,
+    "gun": 13.0,
+    "rel": -0.014
+   },
+   {
+    "varyant": 0,
+    "gun": 13.5,
+    "rel": -0.079
+   },
+   {
+    "varyant": 0,
+    "gun": 14.0,
+    "rel": -0.197
+   },
+   {
+    "varyant": 0,
+    "gun": 14.5,
+    "rel": -0.224
+   },
+   {
+    "varyant": 0,
+    "gun": 15.5,
+    "rel": -0.084
+   },
+   {
+    "varyant": 0,
+    "gun": 16.0,
+    "rel": -0.188
+   },
+   {
+    "varyant": 0,
+    "gun": 16.5,
+    "rel": -0.196
+   },
+   {
+    "varyant": 0,
+    "gun": 17.0,
+    "rel": -0.374
+   },
+   {
+    "varyant": 0,
+    "gun": 17.5,
+    "rel": -0.625
+   },
+   {
+    "varyant": 0,
+    "gun": 18.0,
+    "rel": -0.362
+   },
+   {
+    "varyant": 0,
+    "gun": 18.5,
+    "rel": -0.103
+   },
+   {
+    "varyant": 0,
+    "gun": 19.0,
+    "rel": -0.065
+   },
+   {
+    "varyant": 0,
+    "gun": 19.5,
+    "rel": -0.115
+   },
+   {
+    "varyant": 0,
+    "gun": 20.0,
+    "rel": 0.001
+   },
+   {
+    "varyant": 0,
+    "gun": 21.0,
+    "rel": -0.17
+   },
+   {
+    "varyant": 0,
+    "gun": 21.5,
+    "rel": -0.083
+   },
+   {
+    "varyant": 0,
+    "gun": 22.000000000000004,
+    "rel": -0.098
+   },
+   {
+    "varyant": 0,
+    "gun": 22.500000000000004,
+    "rel": -0.046
+   },
+   {
+    "varyant": 0,
+    "gun": 23.000000000000004,
+    "rel": -0.052
+   },
+   {
+    "varyant": 0,
+    "gun": 23.500000000000004,
+    "rel": -0.165
+   },
+   {
+    "varyant": 0,
+    "gun": 24.000000000000004,
+    "rel": -0.046
+   },
+   {
+    "varyant": 0,
+    "gun": 24.5,
+    "rel": -0.028
+   },
+   {
+    "varyant": 0,
+    "gun": 25.0,
+    "rel": 0.01
+   },
+   {
+    "varyant": 0,
+    "gun": 25.5,
+    "rel": 0.084
+   },
+   {
+    "varyant": 0,
+    "gun": 26.0,
+    "rel": 0.078
+   },
+   {
+    "varyant": 0,
+    "gun": 26.5,
+    "rel": 0.155
+   },
+   {
+    "varyant": 0,
+    "gun": 27.0,
+    "rel": 0.03
+   },
+   {
+    "varyant": 0,
+    "gun": 27.5,
+    "rel": -0.004
+   },
+   {
+    "varyant": 0,
+    "gun": 28.0,
+    "rel": -0.088
+   },
+   {
+    "varyant": 0,
+    "gun": 28.5,
+    "rel": -0.003
+   },
+   {
+    "varyant": 0,
+    "gun": 29.0,
+    "rel": -0.007
+   },
+   {
+    "varyant": 0,
+    "gun": 29.5,
+    "rel": -0.053
+   },
+   {
+    "varyant": 0,
+    "gun": 30.0,
+    "rel": 0.099
+   },
+   {
+    "varyant": 0,
+    "gun": 30.5,
+    "rel": 0.126
+   },
+   {
+    "varyant": 0,
+    "gun": 31.0,
+    "rel": 0.036
+   },
+   {
+    "varyant": 0,
+    "gun": 31.5,
+    "rel": 0.01
+   },
+   {
+    "varyant": 0,
+    "gun": 32.0,
+    "rel": 0.073
+   },
+   {
+    "varyant": 0,
+    "gun": 32.5,
+    "rel": 0.056
+   },
+   {
+    "varyant": 0,
+    "gun": 33.0,
+    "rel": 0.045
+   },
+   {
+    "varyant": 0,
+    "gun": 33.5,
+    "rel": 0.056
+   },
+   {
+    "varyant": 0,
+    "gun": 34.0,
+    "rel": 0.1
+   },
+   {
+    "varyant": 0,
+    "gun": 34.5,
+    "rel": -0.004
+   },
+   {
+    "varyant": 0,
+    "gun": 35.0,
+    "rel": 0.058
+   },
+   {
+    "varyant": 0,
+    "gun": 35.5,
+    "rel": 0.179
+   },
+   {
+    "varyant": 0,
+    "gun": 36.0,
+    "rel": 0.236
+   },
+   {
+    "varyant": 0,
+    "gun": 36.5,
+    "rel": 0.221
+   },
+   {
+    "varyant": 0,
+    "gun": 37.0,
+    "rel": 0.231
+   },
+   {
+    "varyant": 0,
+    "gun": 37.5,
+    "rel": 0.288
+   },
+   {
+    "varyant": 0,
+    "gun": 38.0,
+    "rel": 0.3
+   },
+   {
+    "varyant": 0,
+    "gun": 38.5,
+    "rel": 0.233
+   },
+   {
+    "varyant": 0,
+    "gun": 39.0,
+    "rel": 0.337
+   },
+   {
+    "varyant": 0,
+    "gun": 39.5,
+    "rel": 0.216
+   },
+   {
+    "varyant": 0,
+    "gun": 40.0,
+    "rel": 0.165
+   },
+   {
+    "varyant": 0,
+    "gun": 40.5,
+    "rel": 0.175
+   },
+   {
+    "varyant": 0,
+    "gun": 41.0,
+    "rel": 0.039
+   },
+   {
+    "varyant": 0,
+    "gun": 41.5,
+    "rel": 0.042
+   },
+   {
+    "varyant": 0,
+    "gun": 42.0,
+    "rel": 0.032
+   },
+   {
+    "varyant": 0,
+    "gun": 42.5,
+    "rel": 0.054
+   },
+   {
+    "varyant": 0,
+    "gun": 43.0,
+    "rel": 0.035
+   },
+   {
+    "varyant": 0,
+    "gun": 43.50000000000001,
+    "rel": 0.023
+   },
+   {
+    "varyant": 0,
+    "gun": 44.00000000000001,
+    "rel": 0.028
+   },
+   {
+    "varyant": 0,
+    "gun": 44.50000000000001,
+    "rel": -0.047
+   },
+   {
+    "varyant": 0,
+    "gun": 45.00000000000001,
+    "rel": -0.119
+   },
+   {
+    "varyant": 0,
+    "gun": 45.50000000000001,
+    "rel": -0.207
+   },
+   {
+    "varyant": 0,
+    "gun": 46.00000000000001,
+    "rel": -0.074
+   },
+   {
+    "varyant": 0,
+    "gun": 46.50000000000001,
+    "rel": -0.12
+   },
+   {
+    "varyant": 0,
+    "gun": 47.00000000000001,
+    "rel": -0.2
+   },
+   {
+    "varyant": 0,
+    "gun": 47.50000000000001,
+    "rel": -0.161
+   },
+   {
+    "varyant": 0,
+    "gun": 48.00000000000001,
+    "rel": -0.261
+   },
+   {
+    "varyant": 0,
+    "gun": 48.50000000000001,
+    "rel": -0.283
+   },
+   {
+    "varyant": 0,
+    "gun": 49.0,
+    "rel": -0.241
+   },
+   {
+    "varyant": 0,
+    "gun": 49.5,
+    "rel": -0.204
+   },
+   {
+    "varyant": 0,
+    "gun": 50.0,
+    "rel": -0.191
+   },
+   {
+    "varyant": 0,
+    "gun": 50.5,
+    "rel": -0.332
+   },
+   {
+    "varyant": 0,
+    "gun": 51.0,
+    "rel": -0.371
+   },
+   {
+    "varyant": 0,
+    "gun": 51.5,
+    "rel": -0.392
+   },
+   {
+    "varyant": 0,
+    "gun": 52.0,
+    "rel": -0.435
+   },
+   {
+    "varyant": 0,
+    "gun": 52.5,
+    "rel": -0.381
+   },
+   {
+    "varyant": 0,
+    "gun": 53.0,
+    "rel": -0.363
+   },
+   {
+    "varyant": 0,
+    "gun": 54.0,
+    "rel": -0.301
+   },
+   {
+    "varyant": 0,
+    "gun": 54.5,
+    "rel": -0.274
+   },
+   {
+    "varyant": 0,
+    "gun": 55.0,
+    "rel": -0.272
+   },
+   {
+    "varyant": 0,
+    "gun": 55.5,
+    "rel": -0.26
+   },
+   {
+    "varyant": 1,
+    "gun": 6.5,
+    "rel": -0.14
+   },
+   {
+    "varyant": 1,
+    "gun": 7.0,
+    "rel": -0.154
+   },
+   {
+    "varyant": 1,
+    "gun": 7.5,
+    "rel": -0.222
+   },
+   {
+    "varyant": 1,
+    "gun": 8.0,
+    "rel": -0.22
+   },
+   {
+    "varyant": 1,
+    "gun": 8.5,
+    "rel": -0.131
+   },
+   {
+    "varyant": 1,
+    "gun": 9.0,
+    "rel": 0.009
+   },
+   {
+    "varyant": 1,
+    "gun": 9.5,
+    "rel": -0.042
+   },
+   {
+    "varyant": 1,
+    "gun": 10.0,
+    "rel": -0.021
+   },
+   {
+    "varyant": 1,
+    "gun": 10.5,
+    "rel": -0.024
+   },
+   {
+    "varyant": 1,
+    "gun": 11.000000000000002,
+    "rel": 0.048
+   },
+   {
+    "varyant": 1,
+    "gun": 11.500000000000002,
+    "rel": 0.107
+   },
+   {
+    "varyant": 1,
+    "gun": 12.000000000000002,
+    "rel": 0.104
+   },
+   {
+    "varyant": 1,
+    "gun": 12.5,
+    "rel": 0.132
+   },
+   {
+    "varyant": 1,
+    "gun": 13.0,
+    "rel": 0.188
+   },
+   {
+    "varyant": 1,
+    "gun": 13.5,
+    "rel": 0.211
+   },
+   {
+    "varyant": 1,
+    "gun": 14.0,
+    "rel": 0.22
+   },
+   {
+    "varyant": 1,
+    "gun": 14.5,
+    "rel": 0.178
+   },
+   {
+    "varyant": 1,
+    "gun": 15.5,
+    "rel": 0.163
+   },
+   {
+    "varyant": 1,
+    "gun": 16.0,
+    "rel": 0.226
+   },
+   {
+    "varyant": 1,
+    "gun": 16.5,
+    "rel": 0.314
+   },
+   {
+    "varyant": 1,
+    "gun": 17.0,
+    "rel": 0.346
+   },
+   {
+    "varyant": 1,
+    "gun": 17.5,
+    "rel": 0.349
+   },
+   {
+    "varyant": 1,
+    "gun": 18.0,
+    "rel": 0.343
+   },
+   {
+    "varyant": 1,
+    "gun": 18.5,
+    "rel": 0.348
+   },
+   {
+    "varyant": 1,
+    "gun": 19.0,
+    "rel": 0.317
+   },
+   {
+    "varyant": 1,
+    "gun": 19.5,
+    "rel": 0.373
+   },
+   {
+    "varyant": 1,
+    "gun": 20.0,
+    "rel": 0.389
+   },
+   {
+    "varyant": 1,
+    "gun": 21.0,
+    "rel": 0.476
+   },
+   {
+    "varyant": 1,
+    "gun": 21.5,
+    "rel": 0.466
+   },
+   {
+    "varyant": 1,
+    "gun": 22.000000000000004,
+    "rel": 0.454
+   },
+   {
+    "varyant": 1,
+    "gun": 22.500000000000004,
+    "rel": 0.469
+   },
+   {
+    "varyant": 1,
+    "gun": 23.000000000000004,
+    "rel": 0.433
+   },
+   {
+    "varyant": 1,
+    "gun": 23.500000000000004,
+    "rel": 0.477
+   },
+   {
+    "varyant": 1,
+    "gun": 24.000000000000004,
+    "rel": 0.487
+   },
+   {
+    "varyant": 1,
+    "gun": 24.5,
+    "rel": 0.481
+   },
+   {
+    "varyant": 1,
+    "gun": 25.0,
+    "rel": 0.523
+   },
+   {
+    "varyant": 1,
+    "gun": 25.5,
+    "rel": 0.527
+   },
+   {
+    "varyant": 1,
+    "gun": 26.0,
+    "rel": 0.506
+   },
+   {
+    "varyant": 1,
+    "gun": 26.5,
+    "rel": 0.528
+   },
+   {
+    "varyant": 1,
+    "gun": 27.0,
+    "rel": 0.51
+   },
+   {
+    "varyant": 1,
+    "gun": 27.5,
+    "rel": 0.52
+   },
+   {
+    "varyant": 1,
+    "gun": 28.0,
+    "rel": 0.459
+   },
+   {
+    "varyant": 1,
+    "gun": 28.5,
+    "rel": 0.504
+   },
+   {
+    "varyant": 1,
+    "gun": 29.0,
+    "rel": 0.486
+   },
+   {
+    "varyant": 1,
+    "gun": 29.5,
+    "rel": 0.504
+   },
+   {
+    "varyant": 1,
+    "gun": 30.0,
+    "rel": 0.47
+   },
+   {
+    "varyant": 1,
+    "gun": 30.5,
+    "rel": 0.46
+   },
+   {
+    "varyant": 1,
+    "gun": 31.0,
+    "rel": 0.426
+   },
+   {
+    "varyant": 1,
+    "gun": 31.5,
+    "rel": 0.399
+   },
+   {
+    "varyant": 1,
+    "gun": 32.0,
+    "rel": 0.402
+   },
+   {
+    "varyant": 1,
+    "gun": 32.5,
+    "rel": 0.389
+   },
+   {
+    "varyant": 1,
+    "gun": 33.0,
+    "rel": 0.378
+   },
+   {
+    "varyant": 1,
+    "gun": 33.5,
+    "rel": 0.398
+   },
+   {
+    "varyant": 1,
+    "gun": 34.0,
+    "rel": 0.445
+   },
+   {
+    "varyant": 1,
+    "gun": 34.5,
+    "rel": 0.44
+   },
+   {
+    "varyant": 1,
+    "gun": 35.0,
+    "rel": 0.427
+   },
+   {
+    "varyant": 1,
+    "gun": 35.5,
+    "rel": 0.423
+   },
+   {
+    "varyant": 1,
+    "gun": 36.0,
+    "rel": 0.383
+   },
+   {
+    "varyant": 1,
+    "gun": 36.5,
+    "rel": 0.397
+   },
+   {
+    "varyant": 1,
+    "gun": 37.0,
+    "rel": 0.424
+   },
+   {
+    "varyant": 1,
+    "gun": 37.5,
+    "rel": 0.423
+   },
+   {
+    "varyant": 1,
+    "gun": 38.0,
+    "rel": 0.463
+   },
+   {
+    "varyant": 1,
+    "gun": 38.5,
+    "rel": 0.462
+   },
+   {
+    "varyant": 1,
+    "gun": 39.0,
+    "rel": 0.466
+   },
+   {
+    "varyant": 1,
+    "gun": 39.5,
+    "rel": 0.453
+   },
+   {
+    "varyant": 1,
+    "gun": 40.0,
+    "rel": 0.447
+   },
+   {
+    "varyant": 1,
+    "gun": 40.5,
+    "rel": 0.451
+   },
+   {
+    "varyant": 1,
+    "gun": 41.0,
+    "rel": 0.469
+   },
+   {
+    "varyant": 1,
+    "gun": 41.5,
+    "rel": 0.458
+   },
+   {
+    "varyant": 1,
+    "gun": 42.0,
+    "rel": 0.467
+   },
+   {
+    "varyant": 1,
+    "gun": 42.5,
+    "rel": 0.449
+   },
+   {
+    "varyant": 1,
+    "gun": 43.0,
+    "rel": 0.461
+   },
+   {
+    "varyant": 1,
+    "gun": 43.50000000000001,
+    "rel": 0.451
+   },
+   {
+    "varyant": 1,
+    "gun": 44.00000000000001,
+    "rel": 0.446
+   },
+   {
+    "varyant": 1,
+    "gun": 44.50000000000001,
+    "rel": 0.434
+   },
+   {
+    "varyant": 1,
+    "gun": 45.00000000000001,
+    "rel": 0.442
+   },
+   {
+    "varyant": 1,
+    "gun": 45.50000000000001,
+    "rel": 0.442
+   },
+   {
+    "varyant": 1,
+    "gun": 46.00000000000001,
+    "rel": 0.453
+   },
+   {
+    "varyant": 1,
+    "gun": 46.50000000000001,
+    "rel": 0.439
+   },
+   {
+    "varyant": 1,
+    "gun": 47.00000000000001,
+    "rel": 0.437
+   },
+   {
+    "varyant": 1,
+    "gun": 47.50000000000001,
+    "rel": 0.416
+   },
+   {
+    "varyant": 1,
+    "gun": 48.00000000000001,
+    "rel": 0.365
+   },
+   {
+    "varyant": 1,
+    "gun": 48.50000000000001,
+    "rel": 0.362
+   },
+   {
+    "varyant": 1,
+    "gun": 49.0,
+    "rel": 0.401
+   },
+   {
+    "varyant": 1,
+    "gun": 49.5,
+    "rel": 0.402
+   },
+   {
+    "varyant": 1,
+    "gun": 50.0,
+    "rel": 0.426
+   },
+   {
+    "varyant": 1,
+    "gun": 50.5,
+    "rel": 0.435
+   },
+   {
+    "varyant": 1,
+    "gun": 51.0,
+    "rel": 0.413
+   },
+   {
+    "varyant": 1,
+    "gun": 51.5,
+    "rel": 0.415
+   },
+   {
+    "varyant": 1,
+    "gun": 52.0,
+    "rel": 0.403
+   },
+   {
+    "varyant": 1,
+    "gun": 52.5,
+    "rel": 0.41
+   },
+   {
+    "varyant": 1,
+    "gun": 53.0,
+    "rel": 0.417
+   },
+   {
+    "varyant": 1,
+    "gun": 54.0,
+    "rel": 0.427
+   },
+   {
+    "varyant": 1,
+    "gun": 54.5,
+    "rel": 0.421
+   },
+   {
+    "varyant": 1,
+    "gun": 55.0,
+    "rel": 0.401
+   },
+   {
+    "varyant": 1,
+    "gun": 55.5,
+    "rel": 0.403
+   },
+   {
+    "varyant": 2,
+    "gun": 6.5,
+    "rel": -0.891
+   },
+   {
+    "varyant": 2,
+    "gun": 7.0,
+    "rel": -1.047
+   },
+   {
+    "varyant": 2,
+    "gun": 7.5,
+    "rel": -1.076
+   },
+   {
+    "varyant": 2,
+    "gun": 8.0,
+    "rel": -1.147
+   },
+   {
+    "varyant": 2,
+    "gun": 8.5,
+    "rel": -1.128
+   },
+   {
+    "varyant": 2,
+    "gun": 9.0,
+    "rel": -1.017
+   },
+   {
+    "varyant": 2,
+    "gun": 9.5,
+    "rel": -1.059
+   },
+   {
+    "varyant": 2,
+    "gun": 10.0,
+    "rel": -0.992
+   },
+   {
+    "varyant": 2,
+    "gun": 10.5,
+    "rel": -1.026
+   },
+   {
+    "varyant": 2,
+    "gun": 11.000000000000002,
+    "rel": -1.023
+   },
+   {
+    "varyant": 2,
+    "gun": 11.500000000000002,
+    "rel": -1.008
+   },
+   {
+    "varyant": 2,
+    "gun": 12.000000000000002,
+    "rel": -1.045
+   },
+   {
+    "varyant": 2,
+    "gun": 12.5,
+    "rel": -0.965
+   },
+   {
+    "varyant": 2,
+    "gun": 13.0,
+    "rel": -1.007
+   },
+   {
+    "varyant": 2,
+    "gun": 13.5,
+    "rel": -0.966
+   },
+   {
+    "varyant": 2,
+    "gun": 14.0,
+    "rel": -0.979
+   },
+   {
+    "varyant": 2,
+    "gun": 14.5,
+    "rel": -0.97
+   },
+   {
+    "varyant": 2,
+    "gun": 15.5,
+    "rel": -1.037
+   },
+   {
+    "varyant": 2,
+    "gun": 16.0,
+    "rel": -1.074
+   },
+   {
+    "varyant": 2,
+    "gun": 16.5,
+    "rel": -1.01
+   },
+   {
+    "varyant": 2,
+    "gun": 17.0,
+    "rel": -1.023
+   },
+   {
+    "varyant": 2,
+    "gun": 17.5,
+    "rel": -1.014
+   },
+   {
+    "varyant": 2,
+    "gun": 18.0,
+    "rel": -0.991
+   },
+   {
+    "varyant": 2,
+    "gun": 18.5,
+    "rel": -0.989
+   },
+   {
+    "varyant": 2,
+    "gun": 19.0,
+    "rel": -0.987
+   },
+   {
+    "varyant": 2,
+    "gun": 19.5,
+    "rel": -0.946
+   },
+   {
+    "varyant": 2,
+    "gun": 20.0,
+    "rel": -0.915
+   },
+   {
+    "varyant": 2,
+    "gun": 21.0,
+    "rel": -0.86
+   },
+   {
+    "varyant": 2,
+    "gun": 21.5,
+    "rel": -0.851
+   },
+   {
+    "varyant": 2,
+    "gun": 22.000000000000004,
+    "rel": -0.884
+   },
+   {
+    "varyant": 2,
+    "gun": 22.500000000000004,
+    "rel": -0.865
+   },
+   {
+    "varyant": 2,
+    "gun": 23.000000000000004,
+    "rel": -0.819
+   },
+   {
+    "varyant": 2,
+    "gun": 23.500000000000004,
+    "rel": -0.747
+   },
+   {
+    "varyant": 2,
+    "gun": 24.000000000000004,
+    "rel": -0.652
+   },
+   {
+    "varyant": 2,
+    "gun": 24.5,
+    "rel": -0.679
+   },
+   {
+    "varyant": 2,
+    "gun": 25.0,
+    "rel": -0.686
+   },
+   {
+    "varyant": 2,
+    "gun": 25.5,
+    "rel": -0.652
+   },
+   {
+    "varyant": 2,
+    "gun": 26.0,
+    "rel": -0.661
+   },
+   {
+    "varyant": 2,
+    "gun": 26.5,
+    "rel": -0.646
+   },
+   {
+    "varyant": 2,
+    "gun": 27.0,
+    "rel": -0.651
+   },
+   {
+    "varyant": 2,
+    "gun": 27.5,
+    "rel": -0.618
+   },
+   {
+    "varyant": 2,
+    "gun": 28.0,
+    "rel": -0.654
+   },
+   {
+    "varyant": 2,
+    "gun": 28.5,
+    "rel": -0.612
+   },
+   {
+    "varyant": 2,
+    "gun": 29.0,
+    "rel": -0.632
+   },
+   {
+    "varyant": 2,
+    "gun": 29.5,
+    "rel": -0.593
+   },
+   {
+    "varyant": 2,
+    "gun": 30.0,
+    "rel": -0.554
+   },
+   {
+    "varyant": 2,
+    "gun": 30.5,
+    "rel": -0.518
+   },
+   {
+    "varyant": 2,
+    "gun": 31.0,
+    "rel": -0.526
+   },
+   {
+    "varyant": 2,
+    "gun": 31.5,
+    "rel": -0.514
+   },
+   {
+    "varyant": 2,
+    "gun": 32.0,
+    "rel": -0.5
+   },
+   {
+    "varyant": 2,
+    "gun": 32.5,
+    "rel": -0.505
+   },
+   {
+    "varyant": 2,
+    "gun": 33.0,
+    "rel": -0.518
+   },
+   {
+    "varyant": 2,
+    "gun": 33.5,
+    "rel": -0.505
+   },
+   {
+    "varyant": 2,
+    "gun": 34.0,
+    "rel": -0.444
+   },
+   {
+    "varyant": 2,
+    "gun": 34.5,
+    "rel": -0.448
+   },
+   {
+    "varyant": 2,
+    "gun": 35.0,
+    "rel": -0.435
+   },
+   {
+    "varyant": 2,
+    "gun": 35.5,
+    "rel": -0.446
+   },
+   {
+    "varyant": 2,
+    "gun": 36.0,
+    "rel": -0.479
+   },
+   {
+    "varyant": 2,
+    "gun": 36.5,
+    "rel": -0.452
+   },
+   {
+    "varyant": 2,
+    "gun": 37.0,
+    "rel": -0.427
+   },
+   {
+    "varyant": 2,
+    "gun": 37.5,
+    "rel": -0.422
+   },
+   {
+    "varyant": 2,
+    "gun": 38.0,
+    "rel": -0.398
+   },
+   {
+    "varyant": 2,
+    "gun": 38.5,
+    "rel": -0.408
+   },
+   {
+    "varyant": 2,
+    "gun": 39.0,
+    "rel": -0.41
+   },
+   {
+    "varyant": 2,
+    "gun": 39.5,
+    "rel": -0.421
+   },
+   {
+    "varyant": 2,
+    "gun": 40.0,
+    "rel": -0.423
+   },
+   {
+    "varyant": 2,
+    "gun": 40.5,
+    "rel": -0.408
+   },
+   {
+    "varyant": 2,
+    "gun": 41.0,
+    "rel": -0.386
+   },
+   {
+    "varyant": 2,
+    "gun": 41.5,
+    "rel": -0.364
+   },
+   {
+    "varyant": 2,
+    "gun": 42.0,
+    "rel": -0.342
+   },
+   {
+    "varyant": 2,
+    "gun": 42.5,
+    "rel": -0.336
+   },
+   {
+    "varyant": 2,
+    "gun": 43.0,
+    "rel": -0.339
+   },
+   {
+    "varyant": 2,
+    "gun": 43.50000000000001,
+    "rel": -0.327
+   },
+   {
+    "varyant": 2,
+    "gun": 44.00000000000001,
+    "rel": -0.331
+   },
+   {
+    "varyant": 2,
+    "gun": 44.50000000000001,
+    "rel": -0.343
+   },
+   {
+    "varyant": 2,
+    "gun": 45.00000000000001,
+    "rel": -0.302
+   },
+   {
+    "varyant": 2,
+    "gun": 45.50000000000001,
+    "rel": -0.287
+   },
+   {
+    "varyant": 2,
+    "gun": 46.00000000000001,
+    "rel": -0.262
+   },
+   {
+    "varyant": 2,
+    "gun": 46.50000000000001,
+    "rel": -0.272
+   },
+   {
+    "varyant": 2,
+    "gun": 47.00000000000001,
+    "rel": -0.297
+   },
+   {
+    "varyant": 2,
+    "gun": 47.50000000000001,
+    "rel": -0.287
+   },
+   {
+    "varyant": 2,
+    "gun": 48.00000000000001,
+    "rel": -0.294
+   },
+   {
+    "varyant": 2,
+    "gun": 48.50000000000001,
+    "rel": -0.301
+   },
+   {
+    "varyant": 2,
+    "gun": 49.0,
+    "rel": -0.282
+   },
+   {
+    "varyant": 2,
+    "gun": 49.5,
+    "rel": -0.28
+   },
+   {
+    "varyant": 2,
+    "gun": 50.0,
+    "rel": -0.282
+   },
+   {
+    "varyant": 2,
+    "gun": 50.5,
+    "rel": -0.253
+   },
+   {
+    "varyant": 2,
+    "gun": 51.0,
+    "rel": -0.247
+   },
+   {
+    "varyant": 2,
+    "gun": 51.5,
+    "rel": -0.247
+   },
+   {
+    "varyant": 2,
+    "gun": 52.0,
+    "rel": -0.261
+   },
+   {
+    "varyant": 2,
+    "gun": 52.5,
+    "rel": -0.28
+   },
+   {
+    "varyant": 2,
+    "gun": 53.0,
+    "rel": -0.261
+   },
+   {
+    "varyant": 2,
+    "gun": 54.0,
+    "rel": -0.244
+   },
+   {
+    "varyant": 2,
+    "gun": 54.5,
+    "rel": -0.228
+   },
+   {
+    "varyant": 2,
+    "gun": 55.0,
+    "rel": -0.228
+   },
+   {
+    "varyant": 2,
+    "gun": 55.5,
+    "rel": -0.231
+   }
+  ],
+  "not": "Datasheet bu deney için treatment ortalamalarının kontrolden daha hızlı arttığını, bunun bir primacy (alışma) etkisine işaret edebileceğini söylüyor."
+ },
+ "uygunluk": {
+  "treatment": 99,
+  "sorunlu": 16,
+  "temiz": 83,
+  "dagilim": {
+   "Atama oranı kayması": 4,
+   "7 günden kısa": 6,
+   "Örneklem 100 binin altında": 1,
+   "Varyans eksik (metrik 2–4)": 5,
+   "7'den az ölçüm noktası": 6
+  },
+  "liste": [
+   {
+    "deney": "3b4300",
+    "varyant": 1,
+    "sure": 39.5,
+    "toplam": 1070916,
+    "sorun": "Varyans eksik (metrik 2–4)"
+   },
+   {
+    "deney": "3b4300",
+    "varyant": 2,
+    "sure": 39.5,
+    "toplam": 1070204,
+    "sorun": "Varyans eksik (metrik 2–4)"
+   },
+   {
+    "deney": "3b4300",
+    "varyant": 3,
+    "sure": 39.5,
+    "toplam": 1071587,
+    "sorun": "Varyans eksik (metrik 2–4)"
+   },
+   {
+    "deney": "4db6c7",
+    "varyant": 2,
+    "sure": 32.0,
+    "toplam": 1454004,
+    "sorun": "Atama oranı kayması"
+   },
+   {
+    "deney": "591c2c",
+    "varyant": 1,
+    "sure": 12.5,
+    "toplam": 69123,
+    "sorun": "Örneklem 100 binin altında"
+   },
+   {
+    "deney": "6f8a33",
+    "varyant": 1,
+    "sure": 118.5,
+    "toplam": 6111765,
+    "sorun": "Atama oranı kayması"
+   },
+   {
+    "deney": "81761c",
+    "varyant": 2,
+    "sure": 118.5,
+    "toplam": 16567121,
+    "sorun": "Atama oranı kayması"
+   },
+   {
+    "deney": "84f653",
+    "varyant": 1,
+    "sure": 2.0,
+    "toplam": 331343,
+    "sorun": "7 günden kısa, 7'den az ölçüm noktası"
+   },
+   {
+    "deney": "a1e2bf",
+    "varyant": 1,
+    "sure": 2.5,
+    "toplam": 5759883,
+    "sorun": "7 günden kısa, 7'den az ölçüm noktası"
+   },
+   {
+    "deney": "a4386f",
+    "varyant": 1,
+    "sure": 89.0,
+    "toplam": 9965808,
+    "sorun": "Atama oranı kayması"
+   },
+   {
+    "deney": "b2da2e",
+    "varyant": 1,
+    "sure": 3.0,
+    "toplam": 681025,
+    "sorun": "7 günden kısa, 7'den az ölçüm noktası"
+   },
+   {
+    "deney": "b2da2e",
+    "varyant": 2,
+    "sure": 3.0,
+    "toplam": 681640,
+    "sorun": "7 günden kısa, 7'den az ölçüm noktası"
+   },
+   {
+    "deney": "b2da2e",
+    "varyant": 3,
+    "sure": 3.0,
+    "toplam": 681127,
+    "sorun": "7 günden kısa, 7'den az ölçüm noktası"
+   },
+   {
+    "deney": "b2da2e",
+    "varyant": 4,
+    "sure": 3.0,
+    "toplam": 680453,
+    "sorun": "7 günden kısa, 7'den az ölçüm noktası"
+   },
+   {
+    "deney": "cf1b96",
+    "varyant": 1,
+    "sure": 94.5,
+    "toplam": 5392541,
+    "sorun": "Varyans eksik (metrik 2–4)"
+   },
+   {
+    "deney": "df31d1",
+    "varyant": 1,
+    "sure": 61.0,
+    "toplam": 4490596,
+    "sorun": "Varyans eksik (metrik 2–4)"
+   }
+  ]
+ }
+}

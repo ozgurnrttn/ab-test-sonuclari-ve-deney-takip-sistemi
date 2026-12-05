@@ -1,0 +1,273 @@
+{
+ "kapsam": {
+  "seri": 342,
+  "nokta_medyan": 64.0,
+  "nokta_toplam": 22522,
+  "not": "Her seride ortalama 66 ara bakış mümkün."
+ },
+ "kural": {
+  "A_sabit_ufuk": {
+   "anlamli": 99,
+   "oran": 28.9
+  },
+  "B_peeking": {
+   "anlamli": 216,
+   "oran": 63.2
+  },
+  "C_guven_dizisi": {
+   "anlamli": 100,
+   "oran": 29.2
+  }
+ },
+ "sisme": {
+  "mutlak": 117,
+  "kat": 2.18,
+  "yanlis_durdurma": 117,
+  "yanlis_oran": 54.2,
+  "isaret_hatasi": 3,
+  "mesru_erken": 99
+ },
+ "cs_karsilastirma": {
+  "cs_yanlis_durdurma": 31,
+  "cs_yanlis_oran": 31.0,
+  "cs_kacirdigi": 30,
+  "not": "Güven dizisi muhafazakârdır: hiç durmadan bakmaya izin verir ama bedeli, sonunda anlamlı çıkan bazı deneyleri hiç yakalayamamaktır."
+ },
+ "tasarruf": {
+  "mesru_erken": 99,
+  "medyan_tasarruf": 80.0,
+  "medyan_ilk_gun": 7.0,
+  "medyan_sure": 42.0,
+  "cs_medyan_tasarruf": 77.2
+ },
+ "ilk_anlamlilik": {
+  "medyan_gun": 6.0,
+  "ilk_hafta": 122,
+  "ilk_hafta_oran": 56.5,
+  "dagilim": [
+   {
+    "bant": "0–3 gün",
+    "adet": 55
+   },
+   {
+    "bant": "4–7 gün",
+    "adet": 67
+   },
+   {
+    "bant": "8–14 gün",
+    "adet": 35
+   },
+   {
+    "bant": "15–28 gün",
+    "adet": 26
+   },
+   {
+    "bant": "29+ gün",
+    "adet": 33
+   }
+  ]
+ },
+ "yanlis_ornek": [
+  {
+   "deney": "591c2c",
+   "varyant": 1,
+   "metrik": 2,
+   "ilk_gun": 1.5,
+   "ilk_rel": -100.0,
+   "sure": 12.5,
+   "son_rel": -0.512,
+   "anlamli_nokta": 1
+  },
+  {
+   "deney": "b382c6",
+   "varyant": 1,
+   "metrik": 3,
+   "ilk_gun": 1.0,
+   "ilk_rel": 11.22,
+   "sure": 60.5,
+   "son_rel": -1.045,
+   "anlamli_nokta": 8
+  },
+  {
+   "deney": "b382c6",
+   "varyant": 1,
+   "metrik": 4,
+   "ilk_gun": 1.0,
+   "ilk_rel": 9.884,
+   "sure": 60.5,
+   "son_rel": -0.98,
+   "anlamli_nokta": 4
+  },
+  {
+   "deney": "f0df06",
+   "varyant": 2,
+   "metrik": 2,
+   "ilk_gun": 1.0,
+   "ilk_rel": 9.162,
+   "sure": 40.0,
+   "son_rel": -0.064,
+   "anlamli_nokta": 2
+  },
+  {
+   "deney": "08bcc2",
+   "varyant": 1,
+   "metrik": 1,
+   "ilk_gun": 1.5,
+   "ilk_rel": -5.398,
+   "sure": 19.5,
+   "son_rel": -0.17,
+   "anlamli_nokta": 4
+  },
+  {
+   "deney": "2203f3",
+   "varyant": 1,
+   "metrik": 3,
+   "ilk_gun": 1.0,
+   "ilk_rel": -5.199,
+   "sure": 42.5,
+   "son_rel": 0.113,
+   "anlamli_nokta": 20
+  },
+  {
+   "deney": "b382c6",
+   "varyant": 1,
+   "metrik": 1,
+   "ilk_gun": 2.0,
+   "ilk_rel": 4.537,
+   "sure": 60.5,
+   "son_rel": -0.179,
+   "anlamli_nokta": 3
+  },
+  {
+   "deney": "64dc88",
+   "varyant": 1,
+   "metrik": 4,
+   "ilk_gun": 3.5,
+   "ilk_rel": -4.175,
+   "sure": 37.5,
+   "son_rel": 0.347,
+   "anlamli_nokta": 6
+  }
+ ],
+ "yanlis_profil": {
+  "medyan_ilk_rel": 1.167,
+  "medyan_son_rel": 0.174,
+  "medyan_anlamli_nokta": 4.0,
+  "tek_nokta": 26
+ },
+ "ornek_seri": {
+  "deney": "591c2c",
+  "varyant": 1,
+  "metrik": 2,
+  "nokta": [
+   {
+    "gun": 1.5000000000000002,
+    "rel": -100.0,
+    "p": 0.00024210926505181246,
+    "ga_alt": -152.29135329257144,
+    "ga_ust": -47.708646707428564,
+    "cs_alt": -421.336550519037,
+    "cs_ust": 221.33655051903696
+   },
+   {
+    "gun": 2.5,
+    "rel": -28.21791320406278,
+    "p": 0.2125682369854797,
+    "ga_alt": -72.54432748701305,
+    "ga_ust": 16.108501078887503,
+    "cs_alt": -231.954998658982,
+    "cs_ust": 175.5191722508564
+   },
+   {
+    "gun": 3.5,
+    "rel": -18.280909374026788,
+    "p": 0.31394583395892206,
+    "ga_alt": -53.84492747662374,
+    "ga_ust": 17.283108728570156,
+    "cs_alt": -157.8666553990142,
+    "cs_ust": 121.30483665096065
+   },
+   {
+    "gun": 4.5,
+    "rel": 0.15792211652793411,
+    "p": 0.9912181505127569,
+    "ga_alt": -27.96148748875303,
+    "ga_ust": 28.277331721808896,
+    "cs_alt": -72.19107603341361,
+    "cs_ust": 72.50692026646949
+   },
+   {
+    "gun": 5.500000000000001,
+    "rel": 4.151184479137549,
+    "p": 0.5661749282031086,
+    "ga_alt": -10.030868920529052,
+    "ga_ust": 18.333237878804148,
+    "cs_alt": -19.59185730304483,
+    "cs_ust": 27.894226261319925
+   },
+   {
+    "gun": 6.5,
+    "rel": -1.1794637476808147,
+    "p": 0.7405185192764233,
+    "ga_alt": -8.16004657575077,
+    "ga_ust": 5.801119080389141,
+    "cs_alt": -12.011540119027682,
+    "cs_ust": 9.652612623666053
+   },
+   {
+    "gun": 7.5,
+    "rel": 1.0141397019186178,
+    "p": 0.7019111871719929,
+    "ga_alt": -4.179192606856591,
+    "ga_ust": 6.207472010693826,
+    "cs_alt": -7.028130151961983,
+    "cs_ust": 9.056409555799219
+   },
+   {
+    "gun": 8.5,
+    "rel": 0.27762616422033676,
+    "p": 0.905905319413433,
+    "ga_alt": -4.325781606631439,
+    "ga_ust": 4.8810339350721135,
+    "cs_alt": -6.851100699278244,
+    "cs_ust": 7.406353027718918
+   },
+   {
+    "gun": 9.5,
+    "rel": 0.8817573081492603,
+    "p": 0.6905694966383775,
+    "ga_alt": -3.4596488244924304,
+    "ga_ust": 5.22316344079095,
+    "cs_alt": -5.841240102395974,
+    "cs_ust": 7.604754718694496
+   },
+   {
+    "gun": 10.5,
+    "rel": 0.2816740628209035,
+    "p": 0.8934997638523247,
+    "ga_alt": -3.842101823090988,
+    "ga_ust": 4.4054499487327945,
+    "cs_alt": -6.104306367391634,
+    "cs_ust": 6.66765449303344
+   },
+   {
+    "gun": 11.500000000000002,
+    "rel": 0.21237278730868517,
+    "p": 0.9138655953827359,
+    "ga_alt": -3.635941916060391,
+    "ga_ust": 4.060687490677761,
+    "cs_alt": -5.747035062417306,
+    "cs_ust": 6.171780637034677
+   },
+   {
+    "gun": 12.5,
+    "rel": -0.5119413573452439,
+    "p": 0.7843936741811574,
+    "ga_alt": -4.1793718585618675,
+    "ga_ust": 3.1554891438713795,
+    "cs_alt": -6.19123627003544,
+    "cs_ust": 5.1673535553449526
+   }
+  ]
+ }
+}

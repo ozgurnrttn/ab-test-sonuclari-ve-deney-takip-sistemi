@@ -1,0 +1,418 @@
+{
+ "test": {
+  "toplam_seri": 396,
+  "testlenebilir": 381,
+  "testlenemeyen": 15,
+  "anlamli": 105,
+  "anlamli_oran": 27.6,
+  "pratik": 56,
+  "anlamli_ama_pratik_degil": 61,
+  "pratik_ama_anlamli_degil": 12,
+  "ikisi": 44,
+  "pratik_esik": 1.0,
+  "alfa": 0.05
+ },
+ "metrik_sonuc": [
+  {
+   "metrik": 1,
+   "test": 99,
+   "anlamli": 26,
+   "anlamli_oran": 26.3,
+   "pozitif_anlamli": 16,
+   "negatif_anlamli": 10,
+   "rel_medyan": 0.034,
+   "rel_mutlak_medyan": 0.174,
+   "mde_medyan": 0.425,
+   "ga_genislik_medyan": 0.595
+  },
+  {
+   "metrik": 2,
+   "test": 94,
+   "anlamli": 27,
+   "anlamli_oran": 28.7,
+   "pozitif_anlamli": 12,
+   "negatif_anlamli": 15,
+   "rel_medyan": -0.002,
+   "rel_mutlak_medyan": 0.268,
+   "mde_medyan": 0.584,
+   "ga_genislik_medyan": 0.817
+  },
+  {
+   "metrik": 3,
+   "test": 94,
+   "anlamli": 25,
+   "anlamli_oran": 26.6,
+   "pozitif_anlamli": 12,
+   "negatif_anlamli": 13,
+   "rel_medyan": -0.002,
+   "rel_mutlak_medyan": 0.333,
+   "mde_medyan": 0.695,
+   "ga_genislik_medyan": 0.973
+  },
+  {
+   "metrik": 4,
+   "test": 94,
+   "anlamli": 27,
+   "anlamli_oran": 28.7,
+   "pozitif_anlamli": 16,
+   "negatif_anlamli": 11,
+   "rel_medyan": -0.001,
+   "rel_mutlak_medyan": 0.349,
+   "mde_medyan": 0.739,
+   "ga_genislik_medyan": 1.033
+  }
+ ],
+ "birincil": {
+  "metrik": 1,
+  "treatment": 99,
+  "anlamli": 26,
+  "anlamli_oran": 26.3,
+  "pozitif": 16,
+  "negatif": 10,
+  "rel_medyan": 0.034,
+  "rel_p5": -0.559,
+  "rel_p95": 1.417,
+  "mde_medyan": 0.425,
+  "mde_min": 0.1906,
+  "mde_max": 4.373,
+  "pratik_esigin_ustunde": 11,
+  "anlamli_ama_kucuk": 17
+ },
+ "pratik_duyarlilik": [
+  {
+   "esik": 0.25,
+   "pratik": 39,
+   "anlamli_ve_pratik": 26
+  },
+  {
+   "esik": 0.5,
+   "pratik": 19,
+   "anlamli_ve_pratik": 14
+  },
+  {
+   "esik": 1.0,
+   "pratik": 11,
+   "anlamli_ve_pratik": 9
+  },
+  {
+   "esik": 2.0,
+   "pratik": 2,
+   "anlamli_ve_pratik": 2
+  },
+  {
+   "esik": 5.0,
+   "pratik": 0,
+   "anlamli_ve_pratik": 0
+  }
+ ],
+ "coklu": {
+  "test_sayisi": 381,
+  "naif": 105,
+  "naif_oran": 27.6,
+  "bonferroni": 43,
+  "bonferroni_esik": 0.00013123359580052493,
+  "bh": 68,
+  "bh_esik": 0.00889041106074188,
+  "beklenen_yanlis_naif": 19.1,
+  "ayni_kontrol_tekrari": 38,
+  "not": "17 deneyde aynı kontrol kolu birden çok treatment'a karşı test ediliyor; bu, testlerin bağımsız olmadığı anlamına gelir. Benjamini-Hochberg pozitif bağımlılık altında geçerliliğini korur, Bonferroni her koşulda geçerlidir ama muhafazakârdır."
+ },
+ "coklu_birincil": {
+  "test": 99,
+  "naif": 26,
+  "bh": 17,
+  "bonferroni": 12
+ },
+ "guc": {
+  "formul": "n = 2·(z_{1−α/2} + z_{1−β})²·σ² / Δ²",
+  "alfa": 0.05,
+  "guc": 0.8
+ },
+ "guc_tablo": [
+  {
+   "metrik": 1,
+   "hedef_rel": 0.5,
+   "n_kol": 2556246.2204208537,
+   "gozlenen_n_medyan": 3057915.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 1,
+   "hedef_rel": 1.0,
+   "n_kol": 639061.5551052134,
+   "gozlenen_n_medyan": 3057915.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 1,
+   "hedef_rel": 2.0,
+   "n_kol": 159765.38877630336,
+   "gozlenen_n_medyan": 3057915.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 1,
+   "hedef_rel": 5.0,
+   "n_kol": 25562.46220420853,
+   "gozlenen_n_medyan": 3057915.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 2,
+   "hedef_rel": 0.5,
+   "n_kol": 4210899.103930688,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": false
+  },
+  {
+   "metrik": 2,
+   "hedef_rel": 1.0,
+   "n_kol": 1052724.775982672,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 2,
+   "hedef_rel": 2.0,
+   "n_kol": 263181.193995668,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 2,
+   "hedef_rel": 5.0,
+   "n_kol": 42108.99103930688,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 3,
+   "hedef_rel": 0.5,
+   "n_kol": 6136313.809756537,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": false
+  },
+  {
+   "metrik": 3,
+   "hedef_rel": 1.0,
+   "n_kol": 1534078.4524391342,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 3,
+   "hedef_rel": 2.0,
+   "n_kol": 383519.61310978356,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 3,
+   "hedef_rel": 5.0,
+   "n_kol": 61363.13809756536,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 4,
+   "hedef_rel": 0.5,
+   "n_kol": 6932843.995039991,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": false
+  },
+  {
+   "metrik": 4,
+   "hedef_rel": 1.0,
+   "n_kol": 1733210.9987599978,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 4,
+   "hedef_rel": 2.0,
+   "n_kol": 433302.74968999944,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": true
+  },
+  {
+   "metrik": 4,
+   "hedef_rel": 5.0,
+   "n_kol": 69328.43995039989,
+   "gozlenen_n_medyan": 3168538.0,
+   "yeterli": true
+  }
+ ],
+ "guc_sure": {
+  "gunluk_kullanici_medyan": 163196.27777777778,
+  "not": "Günlük kullanıcı akışı, son noktadaki toplam örneklemin deney süresine bölünmesiyle tahmin edildi; gerçek günlük akış dalgalanır."
+ },
+ "mde_dagilim": [
+  {
+   "metrik": 1,
+   "p25": 0.3523,
+   "medyan": 0.425,
+   "p75": 0.6348
+  },
+  {
+   "metrik": 2,
+   "p25": 0.4713,
+   "medyan": 0.5842,
+   "p75": 0.8553
+  },
+  {
+   "metrik": 3,
+   "p25": 0.5844,
+   "medyan": 0.6952,
+   "p75": 1.0205
+  },
+  {
+   "metrik": 4,
+   "p25": 0.6164,
+   "medyan": 0.7386,
+   "p75": 1.0838
+  }
+ ],
+ "segment": [
+  {
+   "ad": "Deney süresi",
+   "satir": [
+    {
+     "segment": "0–14 gün",
+     "treatment": 9,
+     "anlamli": 1,
+     "anlamli_oran": 11.1,
+     "pratik": 3,
+     "rel_mutlak_medyan": 0.37,
+     "mde_medyan": 2.361,
+     "gecersiz": 0
+    },
+    {
+     "segment": "15–28 gün",
+     "treatment": 8,
+     "anlamli": 3,
+     "anlamli_oran": 37.5,
+     "pratik": 1,
+     "rel_mutlak_medyan": 0.221,
+     "mde_medyan": 0.483,
+     "gecersiz": 0
+    },
+    {
+     "segment": "29–56 gün",
+     "treatment": 57,
+     "anlamli": 17,
+     "anlamli_oran": 29.8,
+     "pratik": 5,
+     "rel_mutlak_medyan": 0.185,
+     "mde_medyan": 0.425,
+     "gecersiz": 1
+    },
+    {
+     "segment": "57+ gün",
+     "treatment": 25,
+     "anlamli": 5,
+     "anlamli_oran": 20.0,
+     "pratik": 2,
+     "rel_mutlak_medyan": 0.113,
+     "mde_medyan": 0.35,
+     "gecersiz": 3
+    }
+   ]
+  },
+  {
+   "ad": "Örneklem büyüklüğü",
+   "satir": [
+    {
+     "segment": "<1 mn",
+     "treatment": 9,
+     "anlamli": 0,
+     "anlamli_oran": 0.0,
+     "pratik": 2,
+     "rel_mutlak_medyan": 0.384,
+     "mde_medyan": 2.361,
+     "gecersiz": 0
+    },
+    {
+     "segment": "1–5 mn",
+     "treatment": 29,
+     "anlamli": 7,
+     "anlamli_oran": 24.1,
+     "pratik": 4,
+     "rel_mutlak_medyan": 0.228,
+     "mde_medyan": 0.58,
+     "gecersiz": 1
+    },
+    {
+     "segment": "5–20 mn",
+     "treatment": 38,
+     "anlamli": 14,
+     "anlamli_oran": 36.8,
+     "pratik": 2,
+     "rel_mutlak_medyan": 0.168,
+     "mde_medyan": 0.384,
+     "gecersiz": 3
+    },
+    {
+     "segment": "20 mn+",
+     "treatment": 23,
+     "anlamli": 5,
+     "anlamli_oran": 21.7,
+     "pratik": 3,
+     "rel_mutlak_medyan": 0.113,
+     "mde_medyan": 0.336,
+     "gecersiz": 0
+    }
+   ]
+  },
+  {
+   "ad": "Çok kollu deney",
+   "satir": [
+    {
+     "segment": "False",
+     "treatment": 61,
+     "anlamli": 19,
+     "anlamli_oran": 31.1,
+     "pratik": 8,
+     "rel_mutlak_medyan": 0.17,
+     "mde_medyan": 0.387,
+     "gecersiz": 3
+    },
+    {
+     "segment": "True",
+     "treatment": 38,
+     "anlamli": 7,
+     "anlamli_oran": 18.4,
+     "pratik": 3,
+     "rel_mutlak_medyan": 0.176,
+     "mde_medyan": 0.516,
+     "gecersiz": 1
+    }
+   ]
+  },
+  {
+   "ad": "Ölçüm sıklığı",
+   "satir": [
+    {
+     "segment": "Günlük",
+     "treatment": 49,
+     "anlamli": 10,
+     "anlamli_oran": 20.4,
+     "pratik": 7,
+     "rel_mutlak_medyan": 0.169,
+     "mde_medyan": 0.412,
+     "gecersiz": 2
+    },
+    {
+     "segment": "Yarım günlük",
+     "treatment": 50,
+     "anlamli": 16,
+     "anlamli_oran": 32.0,
+     "pratik": 4,
+     "rel_mutlak_medyan": 0.182,
+     "mde_medyan": 0.439,
+     "gecersiz": 2
+    }
+   ]
+  }
+ ],
+ "segment_uyari": "Bunlar KULLANICI segmenti değil, DENEY segmentidir. Veri kullanıcı düzeyinde olmadığı için demografik veya davranışsal segment kırılımı yapılamaz. Ayrıca bu dört kırılım toplam 12 alt grup üretir; her biri ayrı bir test gibi okunursa çoklu karşılaştırma sorunu burada da geçerlidir."
+}

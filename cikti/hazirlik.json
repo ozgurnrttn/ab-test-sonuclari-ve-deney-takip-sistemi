@@ -1,0 +1,289 @@
+{
+ "ham": {
+  "satir": 24153,
+  "deney": 78,
+  "treatment": 99,
+  "seri": 396,
+  "metrik": 4,
+  "donem": "2019-2020",
+  "lisans": "CC BY 4.0"
+ },
+ "seri": {
+  "anlik_min": 2,
+  "anlik_medyan": 61.0,
+  "anlik_max": 246,
+  "kumulatif_seri": 396
+ },
+ "sure": {
+  "min": 2.0,
+  "medyan": 43.50000000000001,
+  "max": 131.0,
+  "ort": 46.6,
+  "bir_hafta_alti": 3,
+  "dort_hafta_ustu": 65,
+  "yarim_gunluk_deney": 40,
+  "gunluk_deney": 38
+ },
+ "kol": {
+  "dagilim": {
+   "1": 61,
+   "2": 14,
+   "3": 2,
+   "4": 1
+  },
+  "cok_kollu_deney": 17,
+  "cok_kollu_treatment": 38
+ },
+ "metrik_tip": [
+  {
+   "metrik": 1,
+   "seri": 99,
+   "testlenebilir": 99,
+   "ort_min": 0.0264784304109291,
+   "ort_medyan": 0.1971983346898962,
+   "ort_max": 0.7723874448091738,
+   "var_medyan": 0.1583111514854278,
+   "ikili_sapma": 0.0,
+   "tip": "İkili (0/1)",
+   "degisim_katsayisi": 2.02
+  },
+  {
+   "metrik": 2,
+   "seri": 99,
+   "testlenebilir": 94,
+   "ort_min": 0.0291606923184535,
+   "ort_medyan": 0.33831180208458794,
+   "ort_max": 2.1231186167140392,
+   "var_medyan": 0.7675584744252063,
+   "ikili_sapma": 0.71198,
+   "tip": "Sayım / oran",
+   "degisim_katsayisi": 2.75
+  },
+  {
+   "metrik": 3,
+   "seri": 99,
+   "testlenebilir": 94,
+   "ort_min": 0.0858742139871701,
+   "ort_medyan": 1.0747903371953997,
+   "ort_max": 5.966040051956209,
+   "var_medyan": 11.289050251465344,
+   "ikili_sapma": 1.00672,
+   "tip": "Sayım / oran",
+   "degisim_katsayisi": 3.23
+  },
+  {
+   "metrik": 4,
+   "seri": 99,
+   "testlenebilir": 94,
+   "ort_min": 1.9881552500764588,
+   "ort_medyan": 25.23672130468236,
+   "ort_max": 148.194364426858,
+   "var_medyan": 7032.0124268387335,
+   "ikili_sapma": 1.08132,
+   "tip": "Sürekli, geniş ölçekli",
+   "degisim_katsayisi": 3.43
+  }
+ ],
+ "eksik": {
+  "satir": 779,
+  "satir_oran": 3.23,
+  "etkilenen_metrik": [
+   2,
+   3,
+   4
+  ],
+  "tam_eksik_seri": 15,
+  "tam_eksik_treatment": [
+   [
+    "3b4300",
+    1
+   ],
+   [
+    "3b4300",
+    2
+   ],
+   [
+    "3b4300",
+    3
+   ],
+   [
+    "cf1b96",
+    1
+   ],
+   [
+    "df31d1",
+    1
+   ]
+  ],
+  "kismi_eksik_seri": 19,
+  "kismi_eksik_treatment": [
+   [
+    "2203f3",
+    1
+   ],
+   [
+    "329386",
+    1
+   ],
+   [
+    "329386",
+    2
+   ],
+   [
+    "48a675",
+    1
+   ],
+   [
+    "6c4737",
+    3
+   ],
+   [
+    "6f8a33",
+    1
+   ],
+   [
+    "ee6ff7",
+    1
+   ]
+  ],
+  "datasheet_iddiasi": "5 out of 99 treatments",
+  "not": "Tüm ölçümlerde eksik olan treatment sayısı datasheet'le birebir uyuşuyor; kısmen eksik olanlar datasheet'te anılmıyor."
+ },
+ "atama": {
+  "treatment": 99,
+  "pay_medyan": 0.4999,
+  "dengeli_tasarim": 95,
+  "dengesiz_tasarim": [
+   {
+    "deney": "54a85a",
+    "varyant": 0,
+    "kontrol": 3320536,
+    "treatment": 102316,
+    "pay": 0.0299
+   },
+   {
+    "deney": "c3d89d",
+    "varyant": 2,
+    "kontrol": 5791379,
+    "treatment": 4965423,
+    "pay": 0.4616
+   },
+   {
+    "deney": "eeefa3",
+    "varyant": 3,
+    "kontrol": 708824,
+    "treatment": 1415810,
+    "pay": 0.6664
+   },
+   {
+    "deney": "81761c",
+    "varyant": 2,
+    "kontrol": 1876887,
+    "treatment": 14690234,
+    "pay": 0.8867
+   }
+  ],
+  "not": "Tasarlanan atama oranı veri setinde kayıtlı değil; buradaki paylar gözlenen son noktadan hesaplandı. Dört treatmentte tasarım açıkça 50/50 değil."
+ },
+ "orneklem": {
+  "kontrol_medyan": 3057915.0,
+  "kontrol_min": 34497.0,
+  "kontrol_max": 64817937.0,
+  "treatment_medyan": 3053850.0,
+  "toplam_medyan": 6111765.0,
+  "yuz_bin_alti": 1,
+  "on_milyon_ustu": 30
+ },
+ "sema": [
+  [
+   "experiment_id",
+   "Metin",
+   "Deneyi benzersiz tanımlar (6 karakterlik anonim kimlik).",
+   "78 deney"
+  ],
+  [
+   "variant_id",
+   "Tamsayı",
+   "Deney içindeki treatment kolu. <strong>Tek başına treatment'ı tanımlamaz</strong> — aynı variant_id farklı deneylerde görülür (datasheet'in uyarısı).",
+   "0 – 4"
+  ],
+  [
+   "metric_id",
+   "Tamsayı",
+   "Karar metriği kimliği. Metriğin ne olduğu veride yazmıyor; tipi varyans yapısından çıkarıldı.",
+   "1 – 4"
+  ],
+  [
+   "time_since_start",
+   "Ondalık",
+   "Deneyin başlangıcından geçen gün. Yarım günlük veya günlük adımlarla.",
+   "0,5 – 131 gün"
+  ],
+  [
+   "count_c",
+   "Tamsayı",
+   "Kontrol kolundaki <strong>kümülatif</strong> kullanıcı sayısı.",
+   "medyan 3,057,915"
+  ],
+  [
+   "count_t",
+   "Tamsayı",
+   "Treatment kolundaki kümülatif kullanıcı sayısı.",
+   "medyan 3,053,850"
+  ],
+  [
+   "mean_c",
+   "Ondalık",
+   "Kontrol kolunun o ana kadarki örneklem ortalaması.",
+   "metriğe göre değişir"
+  ],
+  [
+   "mean_t",
+   "Ondalık",
+   "Treatment kolunun örneklem ortalaması.",
+   "metriğe göre değişir"
+  ],
+  [
+   "variance_c",
+   "Ondalık",
+   "Kontrol kolunun örneklem varyansı. Güven aralığı ve p-değeri bundan hesaplanır.",
+   "779 satırda eksik"
+  ],
+  [
+   "variance_t",
+   "Ondalık",
+   "Treatment kolunun örneklem varyansı.",
+   "779 satırda eksik"
+  ]
+ ],
+ "sema_yok": [
+  [
+   "Kullanıcı kimliği",
+   "Veri kullanıcı düzeyinde değil, kol düzeyinde toplulaştırılmış. Tekrar eden kullanıcı kontrolü yapılamaz."
+  ],
+  [
+   "Atama tarihi / takvim tarihi",
+   "Yalnızca deney başlangıcından geçen gün var. Deneylerin takvimde ne zaman çalıştığı kasıtlı olarak silinmiş (anonimleştirme)."
+  ],
+  [
+   "Segment alanı",
+   "Datasheet açık: alt popülasyon tanımlanmıyor. Kullanıcı segmenti kırılımı yapılamaz; rapor bunun yerine deney düzeyinde segmentasyon kullanır."
+  ],
+  [
+   "Metrik adı ve yönü",
+   "Metriklerin iş anlamı ve 'artması iyi mi' bilgisi yok. Birincil / koruyucu ataması bu raporun analitik tercihidir."
+  ],
+  [
+   "Tasarlanan atama oranı",
+   "Deneyin hedeflediği kol oranı kayıtlı değil; yalnızca gözlenen sayımlar var."
+  ],
+  [
+   "Örneklem büyüklüğü planı / durdurma kuralı",
+   "Deneyin önceden belirlenmiş süresi veya hedef örneklemi yok. Datasheet verinin erken durdurma olmadan toplandığını söylüyor."
+  ],
+  [
+   "Deney adı, hipotez, karar kaydı",
+   "Hepsi anonimleştirme sırasında kaldırılmış. Bu raporun ürettiği deney günlüğü, kayıttan okunmuş değil, veriden <em>yeniden kurulmuş</em> bir günlüktür."
+  ]
+ ]
+}
