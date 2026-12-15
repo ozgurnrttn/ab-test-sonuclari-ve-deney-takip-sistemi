@@ -9,7 +9,7 @@ Ana çıktı tek dosyalık, çevrimdışı çalışan **[`rapor.html`](rapor.htm
 | **Veri** | [ASOS Digital Experiments Dataset](https://osf.io/64jsb/) · DOI 10.17605/OSF.IO/64JSB · CC BY 4.0 |
 | **Hacim** | 24 153 kümülatif ölçüm · 78 deney · 99 treatment · 4 metrik · 396 seri · 2019–2020 |
 | **Çıktı** | `rapor.html` — ~235 KB, 13 bölüm, 13 gömülü SVG, 15 tablo, Türkçe, mobil uyumlu |
-| **Araçlar** | Python · pandas · numpy · scipy · elle yazılmış SVG |
+| **Araçlar** | Python · Pandas · numpy · scipy · elle yazılmış SVG |
 
 ## Rapor ne yapıyor
 
