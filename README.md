@@ -11,6 +11,19 @@ Ana çıktı tek dosyalık, çevrimdışı çalışan **[`rapor.html`](rapor.htm
 | **Çıktı** | `rapor.html` — ~235 KB, 13 bölüm, 13 gömülü SVG, 15 tablo, Türkçe, mobil uyumlu |
 | **Araçlar** | Python · Pandas · numpy · scipy · elle yazılmış SVG |
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Bir A/B testinde en pahalı hata sonuca erken varmak. Deney programındaki “kazanan”ların ne kadarı gerçek? |
+| **Yaklaşım** | ASOS'un yayımladığı 78 deneyin 99 kolunu ve 396 metrik serisini tek bir standart yöntemle analiz ettim; her gün bakıp erken durmanın (peeking) bedelini aynı deneylerin verisiyle ölçtüm, çoklu karşılaştırma düzeltmesi yaptım ve üç aşamalı bir karar kuralı kurdum. |
+| **Bulgu** | Her gün bakıp erken durmak anlamlı bulma oranını %28,9'dan %63,2'ye çıkarıyor; bu erken duruşların %54,2'si deney sonunda anlamsız. 105 anlamlı sonuçtan düzeltme sonrası 43'ü kalıyor. Güven dizisi aynı kararı medyanda %77,2 daha kısa sürede veriyor. |
+| **Önerilen aksiyon** | Erken durmak gerekiyorsa sabit p-değeri yerine güven dizisi kullanmak; çok metrikli deneylerde çoklu karşılaştırma düzeltmesi yapmak; karar vermeden önce kolun okunabilirliğini ve gücünü kontrol etmek; okunamayan 16 kol için deney kurulumunu düzeltmek. |
+
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/ab-test-sonuclari-ve-deney-takip-sistemi](https://ozgurnurettinozturk.com/ab-test-sonuclari-ve-deney-takip-sistemi)
+<!-- /ozet -->
+
 ## Rapor ne yapıyor
 
 Üç soruya sırayla cevap veriyor:
