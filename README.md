@@ -21,7 +21,7 @@ Ana çıktı tek dosyalık, çevrimdışı çalışan **[`rapor.html`](rapor.htm
 | **Bulgu** | Her gün bakıp erken durmak anlamlı bulma oranını %28,9'dan %63,2'ye çıkarıyor; bu erken duruşların %54,2'si deney sonunda anlamsız. 105 anlamlı sonuçtan düzeltme sonrası 43'ü kalıyor. Güven dizisi aynı kararı medyanda %77,2 daha kısa sürede veriyor. |
 | **Önerilen aksiyon** | Erken durmak gerekiyorsa sabit p-değeri yerine güven dizisi kullanmak; çok metrikli deneylerde çoklu karşılaştırma düzeltmesi yapmak; karar vermeden önce kolun okunabilirliğini ve gücünü kontrol etmek; okunamayan 16 kol için deney kurulumunu düzeltmek. |
 
-Ayrıntılı anlatım: [ozgurnurettinozturk.com/ab-test-sonuclari-ve-deney-takip-sistemi](https://ozgurnurettinozturk.com/ab-test-sonuclari-ve-deney-takip-sistemi)
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/ab-test-sonuclari-ve-deney-takip-sistemi](https://ozgurnurettinozturk.com/projeler/ab-test-sonuclari-ve-deney-takip-sistemi)
 <!-- /ozet -->
 
 ## Rapor ne yapıyor
